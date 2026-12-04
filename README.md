@@ -40,13 +40,6 @@ The analysis focuses on:
 | Power BI | Interactive sales dashboard and visual analysis |
 | Tableau | Sales dashboard and product/region analysis |
 
-## Dashboards
-
-The project includes dashboards built in Excel, Power BI, and Tableau.
-
-Add the Tableau preview image to `Tableau/TableauDashboard.webp` and it will display here:
-
-![Adventure Works Tableau Sales Dashboard](Tableau/TableauDashboard.webp)
 
 ## Repository Structure
 
